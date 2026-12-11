@@ -1,3 +1,3 @@
 [submodule "glossary"]
 	path = glossary
-	url = ../cf-sub-glossary.git
+	url = https://github.com/alina-nicoli/cf-sub-glossary.git
