@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="support">
+  <title>Getting support</title>
+  <body>
+    <p>For help with the <keyword keyref="product-name"/>, visit the <xref keyref="support-site"/>.</p>
+    <p><keyword keyref="company-name"/> answers support requests within one business day.</p>
+  </body>
+</topic>

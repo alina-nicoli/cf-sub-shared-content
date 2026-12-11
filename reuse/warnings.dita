@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="reuse-warnings">
+  <title>Reusable warnings</title>
+  <body>
+    <note id="power-warning" type="warning">Disconnect the gateway from power before you open its case.</note>
+    <note id="outdoor-note" type="note">Mount outdoor sensors at least 1.5 m above the ground and away from direct sunlight.</note>
+    <note id="firmware-caution" type="caution">Do not unplug the gateway while a firmware update is running.</note>
+  </body>
+</topic>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="common-steps">
+  <title>Reusable steps</title>
+  <taskbody>
+    <steps>
+      <step id="open-app"><cmd>Open the <keyword keyref="product-name"/> app on your phone.</cmd></step>
+      <step id="pair-gateway"><cmd>Tap <uicontrol>Add device</uicontrol> and hold the gateway's pairing button for 3 seconds.</cmd></step>
+      <step id="confirm-led"><cmd>Wait until the status LED turns solid green.</cmd></step>
+    </steps>
+  </taskbody>
+</task>
